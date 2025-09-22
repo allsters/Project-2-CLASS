@@ -13,7 +13,10 @@ int main()
     double percentToDeduct_2 = 7;
     double percentToDeduct_3 = 10;
     double amountDeducted;
-
+	
+	cout << "-----------------------------------------------" << endl;
+	cout << "my current monthly salary is $" << monthlySalary << endl;
+	cout << "-----------------------------------------------" << endl;
 	cout << "First potental deduction: " << endl;
     amountDeducted = monthlySalary * (percentToDeduct_1 / 100);
 	cout << "percent deducted: << 5 << %";
