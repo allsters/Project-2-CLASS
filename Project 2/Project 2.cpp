@@ -1,38 +1,38 @@
-// Project 2.cpp : This program shows how much needs to be deducted from your salary to reach your retirement goal
+// Extracting_Digits.cpp : This program shows how to extract digits mathematically from an integer.
 //
 
 #include <iostream>
-#include <cmath>
 
 using namespace std;
 
 int main()
 {
-    double monthlySalary = 6000;
-    double percentToDeduct_1 = 5;
-    double percentToDeduct_2 = 7;
-    double percentToDeduct_3 = 10;
-    double amountDeducted;
-	
-	cout << "-----------------------------------------------" << endl;
-	cout << "my current monthly salary is $" << monthlySalary << endl;
-	cout << "-----------------------------------------------" << endl;
-	cout << "First potental deduction: " << endl;
-    amountDeducted = monthlySalary * (percentToDeduct_1 / 100);
-	cout << "percent deducted: << 5 << %";
-	cout << "amount deducted : $" << amountDeducted << endl;
-	cout << "-----------------------------------------------" << endl;
+	int digit1, digit2, digit3, digit4;
+	int number = 6030;
 
-	cout << "second potental deduction: " << endl;
-	amountDeducted = monthlySalary * (percentToDeduct_2 / 100);
-	cout << "percent deducted: << 7 <<  % ";
-		cout << "amount deducted : $" << amountDeducted << endl;
-		cout << "-----------------------------------------------" << endl;
+	// Extract low order digit and then recalculate number without that digit
+	digit1 = number % 10;
+	number = number / 10;
 
-	cout << "third potental deduction: " << endl;
-	amountDeducted = monthlySalary * (percentToDeduct_3 / 100);
-	cout << "percent deducted: << 10 <<  % ";
-		cout << "amount deducted : $" << amountDeducted << endl;
+	cout << "The number is now: " << number << endl;
+	cout << "------------------------------------------" << endl;
+
+	digit2 = number % 10;
+	number = number / 10;
+	cout << "The number is now: " << number << endl;
+	cout << "------------------------------------------" << endl;
+
+	digit3 = number % 10;
+	number = number / 10;
+	cout << "The number is now: " << number << endl;
+	cout << "------------------------------------------" << endl;
+
+	digit4 = number % 10;
+	number = number / 10;
+	cout << "The number is now: " << number << endl;
+	cout << "------------------------------------------" << endl;
+
+	cout << "The digits are: " << digit4 << " " << digit3 << " " << digit2 << " " << digit1 << endl;
+
 	return 0;
-
 }
