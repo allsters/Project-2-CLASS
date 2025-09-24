@@ -15,7 +15,7 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="Project 2.cpp">
+    <ClCompile Include="Calculating Percentages.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
